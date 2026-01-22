@@ -1,0 +1,18 @@
+# Core Semantic Kernel with Ollama support
+semantic-kernel
+
+# Data Validation & Schemas
+pydantic
+
+# HTTP Client (required for local Ollama calls)
+httpx
+
+# Environment Management
+python-dotenv
+
+# Async handling (native to Python 3.10+)
+asyncio
+
+ollama
+
+
